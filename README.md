@@ -170,24 +170,12 @@ To configure:
 ---
 
 ## 📸 Application Screenshots
+<img width="1916" height="962" alt="Screenshot 2026-11-30 095041" src="https://github.com/user-attachments/assets/4f9ef11d-142e-4fc8-92de-440d2dc10959" />
+<img width="871" height="907" alt="Screenshot 2026-11-30 095111" src="https://github.com/user-attachments/assets/8c038b40-4acb-477e-bc40-e065192be294" />
+<img width="872" height="400" alt="Screenshot 2026-11-30 095128" src="https://github.com/user-attachments/assets/3a85c3ef-cf28-46c9-8d2b-9f3943811003" />
+<img width="872" height="400" alt="Screenshot 2026-11-30 095128" src="https://github.com/user-attachments/assets/031cff55-cd4d-46f6-bafc-6203430fe10d" />
 
-Add your application screenshots here.
 
-```text
-screenshots/
-    home.png
-    recommendations.png
-```
-
-Example:
-
-```markdown
-![CineMatch Home Page](screenshots/home.png)
-
-![Movie Recommendations](screenshots/recommendations.png)
-```
-
----
 
 ## 🔮 Future Improvements
 
